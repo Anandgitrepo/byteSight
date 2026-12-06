@@ -74,6 +74,7 @@ export const AuthProvider = ({ children }) => {
 
   const logout = () => {
     localStorage.removeItem('bytesight_token');
+    localStorage.removeItem('bytesight_local_session');
     setUser(null);
     setProgressSummary(null);
     setPendingProblem(null);
