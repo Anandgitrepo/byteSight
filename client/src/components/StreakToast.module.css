@@ -1,0 +1,98 @@
+@keyframes slideUp {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.stack {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-width: 390px;
+}
+
+.toastCard {
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-color: rgba(245, 158, 11, 0.6);
+  box-shadow: 0 8px 28px rgba(245, 158, 11, 0.25);
+  animation: slideUp 0.24s ease-out;
+}
+
+.flameIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(244, 63, 94, 0.24));
+  color: #F59E0B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.toastText {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  flex: 1;
+}
+
+.toastText strong {
+  color: var(--text-primary);
+}
+
+.toastText span {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.promptCard {
+  padding: 0.85rem 1rem;
+  border-color: rgba(16, 185, 129, 0.55);
+  box-shadow: 0 8px 26px rgba(16, 185, 129, 0.2);
+  animation: slideUp 0.24s ease-out;
+}
+
+.promptBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.promptTitle {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.promptActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.dismissBtn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+}
+
+.dismissBtn:hover {
+  color: var(--text-primary);
+}

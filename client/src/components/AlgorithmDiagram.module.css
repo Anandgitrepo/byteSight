@@ -1,0 +1,15 @@
+.diagramContainer {
+  width: 100%;
+  padding: 0.85rem;
+  border-radius: 12px;
+  background-color: #0B1120;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  overflow-x: auto;
+}
+
+.svg {
+  width: 100%;
+  min-width: 520px;
+  height: auto;
+  display: block;
+}

@@ -1,0 +1,140 @@
+export const DS_CONFIG = {
+  array: {
+    id: 'array',
+    label: 'Array / Dynamic Array',
+    badge: 'Linear',
+    shortDesc: 'Contiguous memory slots with O(1) random access and automatic capacity doubling.',
+    complexities: [
+      { op: 'Access (arr[i])', time: 'O(1)' },
+      { op: 'Search', time: 'O(n)' },
+      { op: 'Insert at Index', time: 'O(n)' },
+      { op: 'Append (Amortized)', time: 'O(1)' },
+      { op: 'Delete at Index', time: 'O(n)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  stack: {
+    id: 'stack',
+    label: 'Stack (LIFO)',
+    badge: 'Linear',
+    shortDesc: 'Last-In, First-Out container governed by a single TOP pointer.',
+    complexities: [
+      { op: 'Push', time: 'O(1)' },
+      { op: 'Pop', time: 'O(1)' },
+      { op: 'Peek / Top', time: 'O(1)' },
+      { op: 'IsEmpty', time: 'O(1)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  queue: {
+    id: 'queue',
+    label: 'Queue (FIFO)',
+    badge: 'Linear',
+    shortDesc: 'First-In, First-Out channel tracked via FRONT and REAR pointers.',
+    complexities: [
+      { op: 'Enqueue (Rear)', time: 'O(1)' },
+      { op: 'Dequeue (Front)', time: 'O(1)' },
+      { op: 'Peek Front', time: 'O(1)' },
+      { op: 'IsEmpty', time: 'O(1)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  linkedlist: {
+    id: 'linkedlist',
+    label: 'Singly Linked List',
+    badge: 'Linear',
+    shortDesc: 'Heap-allocated nodes chained by next pointers, supporting O(1) head insertion and in-place reversal.',
+    complexities: [
+      { op: 'Insert Head', time: 'O(1)' },
+      { op: 'Insert Tail / Pos', time: 'O(n)' },
+      { op: 'Delete Node', time: 'O(n)' },
+      { op: 'Search', time: 'O(n)' },
+      { op: 'Reverse (In-Place)', time: 'O(n)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  bst: {
+    id: 'bst',
+    label: 'Binary Search Tree (BST)',
+    badge: 'Tree',
+    shortDesc: 'Ordered binary tree where left < node < right, enabling fast lookup and recursive traversals.',
+    complexities: [
+      { op: 'Search', time: 'O(log n) avg / O(n) worst' },
+      { op: 'Insert', time: 'O(log n) avg / O(n) worst' },
+      { op: 'Delete', time: 'O(log n) avg / O(n) worst' },
+      { op: 'Inorder / Pre / Post', time: 'O(n)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  avl: {
+    id: 'avl',
+    label: 'AVL Tree (Self-Balancing)',
+    badge: 'Tree',
+    shortDesc: 'Height-balanced BST keeping |BF| <= 1 at every node via animated LL, RR, LR, and RL rotations.',
+    complexities: [
+      { op: 'Search', time: 'O(log n) guaranteed' },
+      { op: 'Insert + Rebalance', time: 'O(log n)' },
+      { op: 'Delete + Rebalance', time: 'O(log n)' },
+      { op: 'Single/Double Rotation', time: 'O(1)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  heap: {
+    id: 'heap',
+    label: 'Binary Heap (Min / Max)',
+    badge: 'Tree',
+    shortDesc: 'Complete binary tree backed by an array; powers Priority Queues with O(log n) heapify swaps.',
+    complexities: [
+      { op: 'Peek Min / Max', time: 'O(1)' },
+      { op: 'Insert (Heapify Up)', time: 'O(log n)' },
+      { op: 'Extract Top (Heapify Down)', time: 'O(log n)' },
+      { op: 'Build Heap', time: 'O(n)' },
+      { op: 'Space', time: 'O(n)' },
+    ],
+  },
+  trie: {
+    id: 'trie',
+    label: 'Trie (Prefix Tree)',
+    badge: 'Tree',
+    shortDesc: 'Multi-way character tree storing strings by shared prefixes for O(L) word & prefix lookup.',
+    complexities: [
+      { op: 'Insert Word (len L)', time: 'O(L)' },
+      { op: 'Search Word', time: 'O(L)' },
+      { op: 'StartsWith Prefix', time: 'O(L)' },
+      { op: 'Delete Word', time: 'O(L)' },
+      { op: 'Space', time: 'O(ALPHABET * L * N)' },
+    ],
+  },
+  segtree: {
+    id: 'segtree',
+    label: 'Segment Tree (Range Sum)',
+    badge: 'Tree',
+    shortDesc: 'Divide-and-conquer binary tree answering arbitrary range queries and point updates in O(log n).',
+    complexities: [
+      { op: 'Build Tree', time: 'O(n)' },
+      { op: 'Range Query [L, R]', time: 'O(log n)' },
+      { op: 'Point Update', time: 'O(log n)' },
+      { op: 'Space', time: 'O(4n)' },
+    ],
+  },
+  graph: {
+    id: 'graph',
+    label: 'Graph (BFS / DFS / Dijkstra)',
+    badge: 'Graph',
+    shortDesc: 'Weighted & unweighted vertices with animated level-order BFS, recursive DFS, and Dijkstra shortest paths.',
+    complexities: [
+      { op: 'BFS Traversal', time: 'O(V + E)' },
+      { op: 'DFS Traversal', time: 'O(V + E)' },
+      { op: "Dijkstra's Shortest Path", time: 'O((V + E) log V)' },
+      { op: 'Space', time: 'O(V + E)' },
+    ],
+  },
+};
+
+export const SPEED_DELAY_MS = {
+  0.5: 900,
+  1: 480,
+  2: 220,
+};
+
+export const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
